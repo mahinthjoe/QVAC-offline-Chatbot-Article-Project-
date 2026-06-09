@@ -28,6 +28,7 @@
     },
     "plugins": [
       "expo-router",
+      "@qvac/sdk/expo-plugin",
       [
         "expo-splash-screen",
         {
@@ -37,7 +38,8 @@
             "imageWidth": 76
           }
         }
-      ]
+      ],
+      "expo-build-properties"
     ],
     "experiments": {
       "typedRoutes": true,
